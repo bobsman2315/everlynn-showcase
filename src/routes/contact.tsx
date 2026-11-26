@@ -11,7 +11,7 @@ export const Route = createFileRoute("/contact")({
       {
         name: "description",
         content:
-          "Contact Jalsutra at 09674341297 or info@jalsutra.co.in. Bulk jar ordering, wedding booking, and corporate co-branding quotes.",
+          "Contact Jalsutra at 09748173113 or info@jalsutra.co.in. Bulk jar ordering, wedding booking, and corporate co-branding quotes.",
       },
     ],
   }),
@@ -20,7 +20,7 @@ export const Route = createFileRoute("/contact")({
 
 const fadeUp = {
   hidden: { opacity: 0, y: 30 },
-  show: { opacity: 1, y: 0, transition: { duration: 0.8, ease: [0.22, 1, 0.36, 1] } },
+  show: { opacity: 1, y: 0, transition: { duration: 0.8, ease: [0.22, 1, 0.36, 1] as const } },
 };
 
 function Reveal({
@@ -138,9 +138,6 @@ function ContactPage() {
 
   return (
     <div className="py-16 md:py-24 px-6 md:px-12 bg-background relative overflow-hidden">
-      {/* Glow effect */}
-      <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[800px] h-[800px] bg-gold/5 rounded-full blur-[160px] pointer-events-none" />
-
       <div className="max-w-6xl mx-auto">
         {/* Title */}
         <Reveal>
@@ -182,10 +179,10 @@ function ContactPage() {
                     Call or WhatsApp
                   </p>
                   <a
-                    href="tel:+919674341297"
+                    href="tel:+919748173113"
                     className="text-base text-ivory hover:text-gold transition-colors font-light mt-0.5 block"
                   >
-                    +91 96743 41297
+                    +91 97481 73113
                   </a>
                 </div>
               </div>
@@ -285,7 +282,7 @@ function ContactPage() {
                       required
                       value={formData.phone}
                       onChange={(e) => setFormData({ ...formData, phone: e.target.value })}
-                      placeholder="e.g. 09674341297"
+                      placeholder="e.g. 09748173113"
                       className="w-full bg-muted border border-border rounded px-4 py-3 text-sm text-foreground focus:outline-none focus:border-gold/50"
                     />
                   </div>

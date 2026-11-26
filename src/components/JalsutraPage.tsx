@@ -20,7 +20,7 @@ const FACTORY_IMG = "/jalsutra_factory.png";
 
 const fadeUp = {
   hidden: { opacity: 0, y: 30 },
-  show: { opacity: 1, y: 0, transition: { duration: 0.8, ease: [0.22, 1, 0.36, 1] } },
+  show: { opacity: 1, y: 0, transition: { duration: 0.8, ease: [0.22, 1, 0.36, 1] as const } },
 };
 
 function Reveal({
@@ -90,9 +90,9 @@ function Hero() {
           {words.map((w, i) => (
             <motion.span
               key={i}
-              initial={{ opacity: 0, y: 30, filter: "blur(6px)" }}
-              animate={{ opacity: 1, y: 0, filter: "blur(0px)" }}
-              transition={{ duration: 0.8, delay: 0.3 + i * 0.06, ease: [0.22, 1, 0.36, 1] }}
+              initial={{ opacity: 0, y: 15 }}
+              animate={{ opacity: 1, y: 0 }}
+              transition={{ duration: 0.5, delay: 0.1 + i * 0.03, ease: "easeOut" }}
               className="inline-block mr-[0.25em]"
             >
               {w.includes("precision") || w.includes("purity") ? (
@@ -213,7 +213,7 @@ function ProductsPreview() {
       size: "1 Ltr Bottle (Pack of 8)",
       desc: "Flagship retail option. Mineral enriched, perfect for fitness.",
       price: "₹120 / Pack",
-      image: "/jalsutra_1l_bottle.png",
+      image: "/jalsutra_1l_bottle_new.png",
     },
     {
       size: "250 ml Bottle",
@@ -400,10 +400,10 @@ function ContactHome() {
                       WhatsApp or Call
                     </p>
                     <a
-                      href="tel:+919674341297"
+                      href="tel:+919748173113"
                       className="text-sm text-ivory hover:text-gold transition-colors font-medium mt-0.5 block"
                     >
-                      +91 96743 41297
+                      +91 97481 73113
                     </a>
                   </div>
                 </div>
@@ -467,7 +467,7 @@ function ContactHome() {
                       required
                       value={formData.phone}
                       onChange={(e) => setFormData({ ...formData, phone: e.target.value })}
-                      placeholder="e.g. 09674341297"
+                      placeholder="e.g. 09748173113"
                       className="w-full bg-muted border border-border rounded px-4 py-3 text-sm text-foreground focus:outline-none focus:border-gold/50"
                     />
                   </div>

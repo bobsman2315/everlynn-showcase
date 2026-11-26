@@ -61,8 +61,8 @@ export function Footer() {
             </p>
             <ul className="space-y-3 font-light text-xs text-ivory/80">
               <li>
-                <a href="tel:+919674341297" className="hover:text-gold transition-colors">
-                  WhatsApp: +91 96743 41297
+                <a href="tel:+919748173113" className="hover:text-gold transition-colors">
+                  WhatsApp: +91 97481 73113
                 </a>
               </li>
               <li>

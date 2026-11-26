@@ -18,7 +18,7 @@ export const Route = createFileRoute("/products")({
 
 const fadeUp = {
   hidden: { opacity: 0, y: 30 },
-  show: { opacity: 1, y: 0, transition: { duration: 0.8, ease: [0.22, 1, 0.36, 1] } },
+  show: { opacity: 1, y: 0, transition: { duration: 0.8, ease: [0.22, 1, 0.36, 1] as const } },
 };
 
 function Reveal({
@@ -87,7 +87,7 @@ function ProductsPage() {
       useCase:
         "Our flagship best seller. Reliable thirst-quencher for daily household requirements.",
       badge: "Reliable Daily Choice",
-      image: "/jalsutra_1l_bottle.png",
+      image: "/jalsutra_1l_bottle_new.png",
     },
     {
       size: "500 ml Bottle",
@@ -95,7 +95,7 @@ function ProductsPage() {
       price: "₹10 / Bottle",
       useCase: "Corporate seminars, executive board meetings, and pocket-sized quick hydration.",
       badge: "Meeting Room standard",
-      image: "/jalsutra_small_bottle.png",
+      image: "/jalsutra_500ml_bottle.png",
     },
     {
       size: "250 ml Bottle",
@@ -109,9 +109,6 @@ function ProductsPage() {
 
   return (
     <div className="py-16 md:py-24 px-6 md:px-12 bg-background relative overflow-hidden">
-      {/* Background caustics */}
-      <div className="absolute top-0 left-0 w-[600px] h-[600px] bg-royal/10 rounded-full blur-[140px] pointer-events-none" />
-
       <div className="max-w-6xl mx-auto">
         {/* Title */}
         <Reveal>
@@ -221,7 +218,6 @@ function ProductsPage() {
             delay={0.15}
             className="dark-section lg:col-span-5 bg-royal-deep border border-border p-8 md:p-12 rounded-xl flex flex-col justify-between text-center relative overflow-hidden"
           >
-            <div className="absolute top-0 right-0 w-[200px] h-[200px] bg-gold/5 rounded-full blur-[80px] pointer-events-none" />
             <div>
               <div className="w-12 h-12 bg-gold/10 border border-gold/25 rounded-full flex items-center justify-center text-gold mx-auto mb-6">
                 <Package size={24} />

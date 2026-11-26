@@ -18,7 +18,7 @@ export const Route = createFileRoute("/about")({
 
 const fadeUp = {
   hidden: { opacity: 0, y: 30 },
-  show: { opacity: 1, y: 0, transition: { duration: 0.8, ease: [0.22, 1, 0.36, 1] } },
+  show: { opacity: 1, y: 0, transition: { duration: 0.8, ease: [0.22, 1, 0.36, 1] as const } },
 };
 
 function Reveal({
@@ -49,10 +49,6 @@ import { type ReactNode } from "react";
 function AboutPage() {
   return (
     <div className="py-16 md:py-24 px-6 md:px-12 bg-background relative overflow-hidden">
-      {/* Background decoration */}
-      <div className="absolute top-1/4 right-0 w-[500px] h-[500px] bg-gold/5 rounded-full blur-[140px] pointer-events-none" />
-      <div className="absolute bottom-1/4 left-0 w-[500px] h-[500px] bg-royal/15 rounded-full blur-[140px] pointer-events-none" />
-
       <div className="max-w-6xl mx-auto">
         {/* Breadcrumb / Title */}
         <Reveal>
